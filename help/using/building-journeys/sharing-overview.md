@@ -3,11 +3,8 @@ product: adobe campaign
 title: Panoramica sulla condivisione delle fasi del percorso
 description: Panoramica sulla condivisione delle fasi del percorso
 badge: label="Legacy" type="Informative"
-feature: Journeys
-role: User
-level: Intermediate
 exl-id: 95ca5fdb-38b7-47a0-b1a9-b1b26bf8e5f5
-source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
 source-wordcount: '547'
 ht-degree: 15%
@@ -69,4 +66,4 @@ Gli eventi dei passaggi di Journey Orchestration possono essere collegati ad alt
 
 * Customer Journey Analytics acquisisce il set di dati &quot;Evento passaggio Percorso&quot;.
 * Il campo **profileID** nello &quot;Schema evento passaggio di Percorso per Journey Orchestration&quot; associato è definito come campo Identity. In Customer Journey Analytics, puoi quindi collegare questo set di dati a qualsiasi altro set di dati con lo stesso valore dell’identificatore basato su persona.
-* Se desideri utilizzare questo set di dati in Customer Journey Analytics, per l&#39;analisi del percorso cross-channel, consulta questa [documentazione](https://experienceleague.adobe.com/docs/analytics-platform/using/cja-usecases/cross-channel.html?lang=it).
+* Se desideri utilizzare questo set di dati in Customer Journey Analytics, per l&#39;analisi del percorso cross-channel, consulta questa [documentazione](https://experienceleague.adobe.com/docs/analytics-platform/using/cja-usecases/cross-channel.html).

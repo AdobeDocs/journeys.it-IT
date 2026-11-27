@@ -3,11 +3,8 @@ product: adobe campaign
 title: Campi di esecuzione dell’azione eventi journeyStep
 description: Campi di esecuzione dell’azione eventi journeyStep
 badge: label="Legacy" type="Informative"
-feature: Journeys
-role: User
-level: Intermediate
 exl-id: 9af66037-63d7-41a8-86d1-b03c655dfb82
-source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
 source-wordcount: '376'
 ht-degree: 19%

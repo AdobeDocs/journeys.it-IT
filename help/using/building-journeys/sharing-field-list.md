@@ -2,12 +2,9 @@
 title: Elenco dei campi evento del passaggio
 description: Elenco dei campi evento del passaggio
 badge: label="Legacy" type="Informative"
-feature: Journeys
 topic: Content Management
-role: User
-level: Intermediate
 exl-id: b7568080-b88c-415c-9d3f-cc1361664838
-source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
 source-wordcount: '361'
 ht-degree: 31%
