@@ -2,13 +2,11 @@
 product: adobe campaign
 title: Conclusione di un percorso
 description: Scopri come terminare un percorso
-feature: Journeys
-role: User
-level: Intermediate
+badge: label="Legacy" type="Informative"
 exl-id: 2d1b9d6b-0a53-436c-b251-ce77cb931aaa
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
-source-wordcount: '411'
+source-wordcount: '412'
 ht-degree: 18%
 ---
 # Conclusione di un percorso
@@ -49,7 +47,7 @@ Impossibile riavviare o eliminare una versione di percorso chiusa. Puoi crearne 
 
    ![](../assets/finish_drop_down_list.png)
 
-1. Fare clic su **[!UICONTROL Close to new entrances]**. Viene visualizzata una finestra di dialogo.
+1. Fai clic su **[!UICONTROL Close to new entrances]**. Viene visualizzata una finestra di dialogo.
 1. Fai clic su **[!UICONTROL Close to new entrances]** per confermare.
 
 ## Interruzione di un percorso
@@ -71,5 +69,5 @@ Quando viene interrotto, un percorso avrà lo stato **[!UICONTROL Stopped]**.
 
 ![](../assets/finish_drop_down_list.png)
 
-1. Fare clic su **[!UICONTROL Stop]**. Viene visualizzata una finestra di dialogo.
+1. Fai clic su **[!UICONTROL Stop]**. Viene visualizzata una finestra di dialogo.
 1. Fai clic su **[!UICONTROL Stop]** per confermare.

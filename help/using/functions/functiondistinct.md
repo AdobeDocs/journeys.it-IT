@@ -2,17 +2,13 @@
 product: adobe campaign
 title: distinct
 description: Scopri il distinto della funzione
-feature: Journeys
-role: Developer
-level: Experienced
+badge: label="Legacy" type="Informative"
 exl-id: 034e4d77-2f0e-4117-9fd4-b9e35ef71a39
-source-git-commit: d3de66b9b28efa2636f5c0fd5a0d7ccb6132dbdd
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
-source-wordcount: '151'
-ht-degree: 6%
-
+source-wordcount: '152'
+ht-degree: 7%
 ---
-
 # distinct {#distinct}
 
 Restituisce i valori o gli oggetti distinti di un elenco specifico. Le voci Null vengono ignorate.

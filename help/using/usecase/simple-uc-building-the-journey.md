@@ -2,13 +2,11 @@
 product: adobe campaign
 title: Creazione del percorso - Semplice
 description: Scopri come creare il percorso di casi d’uso semplice
-feature: Journeys
-role: User
-level: Intermediate
+badge: label="Legacy" type="Informative"
 exl-id: 22bcd7f4-03ee-4e4c-b221-9f14aeadded6
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
-source-wordcount: '456'
+source-wordcount: '457'
 ht-degree: 45%
 ---
 # Creazione di un percorso{#concept_eyw_mcy_w2b}

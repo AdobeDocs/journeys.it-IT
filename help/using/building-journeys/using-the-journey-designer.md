@@ -2,17 +2,13 @@
 product: adobe campaign
 title: Utilizzo del designer del percorso
 description: Ulteriori informazioni sull'utilizzo di Progettazione percorsi
-feature: Journeys
-role: User
-level: Intermediate
+badge: label="Legacy" type="Informative"
 exl-id: 2f001e42-46dd-48aa-b3dd-23bfdf97e1c7
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
-source-wordcount: '1492'
+source-wordcount: '1493'
 ht-degree: 9%
-
 ---
-
 # Utilizzo del designer del percorso {#concept_m1g_5qt_52b}
 
 

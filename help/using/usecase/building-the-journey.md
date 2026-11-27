@@ -2,13 +2,11 @@
 product: adobe campaign
 title: Creazione del percorso - Avanzate
 description: Scopri come creare il percorso del caso di utilizzo avanzato
-feature: Journeys
-role: User
-level: Intermediate
+badge: label="Legacy" type="Informative"
 exl-id: cca6ed3c-e151-4494-9e2d-9ed504bfc54b
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
-source-wordcount: '912'
+source-wordcount: '913'
 ht-degree: 90%
 ---
 # Creazione di un percorso {#concept_owm_kdy_w2b}

@@ -2,13 +2,11 @@
 product: adobe campaign
 title: Informazioni sulla creazione di percorsi
 description: In qualità di utente aziendale, scopri come combinare attività di evento, orchestrazione e azione per creare un percorso.
-feature: Journeys
-role: User
-level: Intermediate
+badge: label="Legacy" type="Informative"
 exl-id: 540b5142-9323-4cc1-9b5a-3fa20a5945bf
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
-source-wordcount: '617'
+source-wordcount: '618'
 ht-degree: 28%
 ---
 # Creazione di un percorso {#concept_gq5_sqt_52b}

@@ -2,13 +2,11 @@
 product: adobe campaign
 title: Utilizzo di azioni personalizzate
 description: Scopri le attività di azione
-feature: Journeys
-role: User
-level: Intermediate
+badge: label="Legacy" type="Informative"
 exl-id: 9996d1eb-ddef-46dd-aaa9-c37fa9deb2f9
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
-source-wordcount: '306'
+source-wordcount: '307'
 ht-degree: 26%
 ---
 # Utilizzo di azioni personalizzate {#section_f2c_hbg_nhb}

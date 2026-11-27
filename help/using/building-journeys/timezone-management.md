@@ -2,17 +2,13 @@
 product: adobe campaign
 title: Gestione del fuso orario
 description: Informazioni sulla gestione del fuso orario
-feature: Journeys
-role: User
-level: Intermediate
+badge: label="Legacy" type="Informative"
 exl-id: c0e67849-caa0-4045-94ed-38e483054e1d
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
-source-wordcount: '334'
+source-wordcount: '335'
 ht-degree: 23%
-
 ---
-
 # Gestione del fuso orario {#timezone_management}
 
 

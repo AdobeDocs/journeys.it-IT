@@ -2,17 +2,13 @@
 product: adobe campaign
 title: distinctWithNull
 description: Scopri la funzione distinctWithNull
-feature: Journeys
-role: Developer
-level: Experienced
+badge: label="Legacy" type="Informative"
 exl-id: 65a904c1-14ff-42b3-8f03-abb97ef47625
-source-git-commit: d3de66b9b28efa2636f5c0fd5a0d7ccb6132dbdd
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
-source-wordcount: '169'
-ht-degree: 5%
-
+source-wordcount: '170'
+ht-degree: 6%
 ---
-
 # distinctWithNull {#distinctWithNull}
 
 Restituisce i valori o gli oggetti distinti di un elenco specifico. Se l&#39;elenco include almeno una voce Null, nell&#39;elenco restituito sarà presente una voce Null.

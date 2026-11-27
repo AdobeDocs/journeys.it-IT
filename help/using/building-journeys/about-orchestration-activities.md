@@ -2,13 +2,11 @@
 product: adobe campaign
 title: Informazioni sulle attività di orchestrazione
 description: Scopri le attività di orchestrazione
-feature: Journeys
-role: User
-level: Intermediate
+badge: label="Legacy" type="Informative"
 exl-id: 3c2de723-d990-43f5-b39d-2348de62bbcc
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
-source-wordcount: '86'
+source-wordcount: '87'
 ht-degree: 75%
 ---
 # Informazioni sulle attività di orchestrazione {#concept_ksq_2rt_52b}

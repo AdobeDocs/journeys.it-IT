@@ -3,13 +3,12 @@ product: adobe campaign
 title: Creazione di un profilo di test
 description: Scopri come creare il profilo di test
 exl-id: f1be46a8-04b9-4f40-b18e-9099099d2e1c
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+badge: label="Legacy" type="Informative"
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '745'
+source-wordcount: '746'
 ht-degree: 11%
-
 ---
-
 # Creare profili di test {#create-test-profiles}
 
 
@@ -42,17 +41,17 @@ Innanzitutto, devi **creare uno schema**. Segui questi passaggi:
 1. Scegli un nome per lo schema.
 1. Nella sezione **[!UICONTROL Mixins]**, fare clic su **[!UICONTROL Add]**.
    ![](../assets/test-profiles-1-bis.png)
-1. Selezionare i mixin appropriati. Assicurarsi di aggiungere il mixin **[!UICONTROL Profile test details]**. Fare clic su **[!UICONTROL Add mixin]**.
+1. Selezionare i mixin appropriati. Assicurarsi di aggiungere il mixin **[!UICONTROL Profile test details]**. Fai clic su **[!UICONTROL Add mixin]**.
    ![](../assets/test-profiles-1-ter.png)
 L’elenco dei mixin viene visualizzato nella schermata di panoramica dello schema.
    ![](../assets/test-profiles-2.png)
 1. Nell’elenco dei campi, fai clic sul campo che desideri definire come identità primaria.
    ![](../assets/test-profiles-3.png)
-1. Nel pannello di destra **[!UICONTROL Field properties]**, seleziona le opzioni **[!UICONTROL Identity]** e **[!UICONTROL Primary Identity]** e seleziona uno spazio dei nomi. Se desideri che l&#39;identità primaria sia un indirizzo e-mail, scegli lo spazio dei nomi **[!UICONTROL Email]**. Fare clic su **[!UICONTROL Apply]**.
+1. Nel pannello di destra **[!UICONTROL Field properties]**, seleziona le opzioni **[!UICONTROL Identity]** e **[!UICONTROL Primary Identity]** e seleziona uno spazio dei nomi. Se desideri che l&#39;identità primaria sia un indirizzo e-mail, scegli lo spazio dei nomi **[!UICONTROL Email]**. Fai clic su **[!UICONTROL Apply]**.
    ![](../assets/test-profiles-4.png)
 1. Selezionare lo schema e abilitare l&#39;opzione **[!UICONTROL Profile]** in **[!UICONTROL Schema properties]**.
    ![](../assets/test-profiles-5.png)
-1. Fare clic su **[!UICONTROL Save]**.
+1. Fai clic su **[!UICONTROL Save]**.
 
 >[!NOTE]
 >
@@ -89,7 +88,7 @@ In Adobe Experience Platform, puoi creare profili caricando un file csv contenen
    ![](../assets/test-profiles-14.png)
 1. Scegli **[!UICONTROL Map CSV to XDM schema]**, quindi fai clic su **[!UICONTROL Launch]**.
    ![](../assets/test-profiles-16.png)
-1. Seleziona il set di dati in cui desideri importare i profili. Fare clic su **[!UICONTROL Next]**.
+1. Seleziona il set di dati in cui desideri importare i profili. Fai clic su **[!UICONTROL Next]**.
    ![](../assets/test-profiles-17.png)
 1. Fai clic su **[!UICONTROL Choose files]** e seleziona il file CSV. Al caricamento del file, fare clic su **[!UICONTROL Next]**.
    ![](../assets/test-profiles-18.png)

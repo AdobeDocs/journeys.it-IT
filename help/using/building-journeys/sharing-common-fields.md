@@ -2,13 +2,11 @@
 product: adobe campaign
 title: campi comuni degli eventi journeyStep
 description: campi comuni degli eventi journeyStep
-feature: Journeys
-role: User
-level: Intermediate
+badge: label="Legacy" type="Informative"
 exl-id: 5cf8e6b5-2162-4aa3-b071-96ede31948e6
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
-source-wordcount: '635'
+source-wordcount: '636'
 ht-degree: 8%
 ---
 # campi comuni degli eventi journeyStep {#sharing-common-fields}

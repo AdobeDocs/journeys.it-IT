@@ -2,17 +2,13 @@
 product: adobe campaign
 title: Eventi di reazione
 description: Scopri gli eventi di reazione
-feature: Journeys
-role: User
-level: Intermediate
+badge: label="Legacy" type="Informative"
 exl-id: 2f2a2905-1521-48d9-b593-9b31238282a5
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
-source-wordcount: '475'
+source-wordcount: '476'
 ht-degree: 13%
-
 ---
-
 # Eventi di reazione {#section_dhx_gss_dgb}
 
 

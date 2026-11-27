@@ -2,13 +2,11 @@
 product: adobe campaign
 title: Versioni del percorso
 description: Informazioni sulle versioni di percorso
-feature: Journeys
-role: User
-level: Intermediate
+badge: label="Legacy" type="Informative"
 exl-id: 554d1f60-5d46-4e75-afcb-8209b127c4cd
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
-source-wordcount: '297'
+source-wordcount: '298'
 ht-degree: 76%
 ---
 # Versioni del percorso{#concept_ldc_k55_zgb}

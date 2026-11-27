@@ -2,25 +2,14 @@
 product: adobe campaign
 title: Passaggi aggiuntivi per l’invio di eventi a Journey Orchestration
 description: Scopri i passaggi aggiuntivi per l’invio di eventi a Journey Orchestration
-feature: Journeys
-role: User
-level: Intermediate
+badge: label="Legacy" type="Informative"
 exl-id: 11e337c6-5e05-4898-9953-b6b821af8fd1
 product_v2:
   - id: cf67d108-ecf9-4fde-af49-3a3c39083bc8
     internal-label: Journey Orchestration
-feature_v2:
-  - id: 7de3230f-9523-5ba5-8d5c-2313288b27ef
-    internal-label: Journeys
-role_v2:
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-    internal-label: User
-level_v2:
-  - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
-    internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
-source-wordcount: '379'
+source-wordcount: '380'
 ht-degree: 17%
 ---
 # Passaggi aggiuntivi per inviare eventi a [!DNL Journey Orchestration] {#concept_xrz_n1q_y2b}

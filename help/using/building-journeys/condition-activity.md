@@ -2,17 +2,13 @@
 product: adobe campaign
 title: Attività Condizione
 description: Scopri le attività sulle condizioni
-feature: Journeys
-role: User
-level: Intermediate
+badge: label="Legacy" type="Informative"
 exl-id: 7b44edbe-9d05-4d67-8a64-2a0a553fcb92
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
-source-wordcount: '891'
+source-wordcount: '892'
 ht-degree: 22%
-
 ---
-
 # Attività Condizione{#section_e2n_pft_dgb}
 
 

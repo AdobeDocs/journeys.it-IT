@@ -2,13 +2,11 @@
 product: adobe campaign
 title: Pubblicazione del percorso
 description: Informazioni sulla pubblicazione di percorsi
-feature: Journeys
-role: User
-level: Intermediate
+badge: label="Legacy" type="Informative"
 exl-id: d61dc9f8-e4bb-48c7-9532-a7ff8aab5ad8
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
-source-wordcount: '230'
+source-wordcount: '231'
 ht-degree: 29%
 ---
 # Pubblicazione del percorso{#concept_mtc_lrt_52b}

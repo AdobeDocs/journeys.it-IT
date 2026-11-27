@@ -2,14 +2,12 @@
 product: adobe campaign
 title: Eventi generali
 description: Scopri gli eventi generali
-feature: Journeys
-role: User
-level: Intermediate
+badge: label="Legacy" type="Informative"
 exl-id: 2951928b-baaa-47cd-8142-625bd4a33ecc
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
-source-wordcount: '93'
-ht-degree: 83%
+source-wordcount: '94'
+ht-degree: 84%
 ---
 # Eventi generali {#section_ofg_jss_dgb}
 

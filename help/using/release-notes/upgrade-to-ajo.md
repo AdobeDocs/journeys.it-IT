@@ -6,10 +6,11 @@ exl-id: 887fd3bb-bcd3-4a6d-9817-43049c51ecba
 product_v2:
   - id: cf67d108-ecf9-4fde-af49-3a3c39083bc8
     internal-label: Journey Orchestration
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+badge: label="Legacy" type="Informative"
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '772'
-ht-degree: 2%
+source-wordcount: '773'
+ht-degree: 3%
 ---
 # Aggiornamento dell’ambiente Journey Orchestration a Adobe Journey Optimizer{#ugrade-ajo}
 
@@ -27,7 +28,7 @@ Journey Orchestration è un servizio basato su Adobe Experience Platform che con
 
 <table>
 <tr>
-<th>Prima di</th>
+<th>Prima</th>
 <th>Dopo</th>
 </tr>
 <tr>
@@ -40,7 +41,7 @@ Journey Orchestration è un servizio basato su Adobe Experience Platform che con
 
 <table>
 <tr>
-<th>Prima di</th>
+<th>Prima</th>
 <th>Dopo</th>
 </tr>
 <tr>
@@ -72,7 +73,7 @@ No, mantieni tutti gli oggetti Journey Orchestration e Adobe Experience Platform
 
 <table>
 <tr>
-<th>Prima di</th>
+<th>Prima</th>
 <th>Dopo</th>
 </tr>
 <tr>

@@ -2,17 +2,13 @@
 product: adobe campaign
 title: Verifica del percorso
 description: Informazioni sui test di percorso
-feature: Journeys
-role: User
-level: Intermediate
+badge: label="Legacy" type="Informative"
 exl-id: be413905-0631-4229-a954-80a92651206d
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
-source-wordcount: '1641'
+source-wordcount: '1642'
 ht-degree: 10%
-
 ---
-
 # Verifica del percorso{#testing_the_journey}
 
 
@@ -32,7 +28,7 @@ Solo i profili di test possono accedere a un percorso in modalità di test. È p
 
 Per utilizzare la modalità di test, effettua le seguenti operazioni:
 
-1. Prima di eseguire il test del percorso, verificare che sia valido e che non vi siano errori. Non sarà possibile avviare il test di un percorso con errori. Vedi [questa sezione](../about/troubleshooting.md#section_h3q_kqk_fhb). In caso di errori, viene visualizzato un simbolo di avviso.
+1. Prima di eseguire il test del percorso, verificare che sia valido e che non vi siano errori. Non sarà possibile avviare il test di un percorso con errori. Consulta [questa sezione](../about/troubleshooting.md#section_h3q_kqk_fhb). In caso di errori, viene visualizzato un simbolo di avviso.
 
 1. Per attivare la modalità di test, fare clic sull&#39;interruttore **[!UICONTROL Test]**, situato nell&#39;angolo in alto a destra.
 
