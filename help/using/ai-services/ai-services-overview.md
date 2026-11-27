@@ -2,6 +2,7 @@
 product: adobe campaign
 title: Panoramica del servizio IA
 description: Panoramica del servizio IA
+badge: label="Legacy" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '139'
+source-wordcount: '140'
 ht-degree: 58%
 ---
 # Informazioni sull’integrazione con l’intelligenza artificiale {#ai-overview}
@@ -36,7 +37,7 @@ ht-degree: 58%
 
 L’integrazione con Intelligent Services ti consente di sfruttare la potenza dell’intelligenza artificiale e dell’apprendimento automatico nei casi di utilizzo dell’esperienza del cliente. Questo consente agli analisti di marketing di impostare previsioni specifiche per le esigenze di un’azienda utilizzando configurazioni a livello aziendale senza la necessità di competenze in materia di data science.
 
-Per ulteriori informazioni su Intelligent Services, consulta la [documentazione](https://experienceleague.adobe.com/docs/experience-platform/intelligent-services/home.html?lang=it).
+Per ulteriori informazioni su Intelligent Services, consulta la [documentazione](https://experienceleague.adobe.com/docs/experience-platform/intelligent-services/home.html).
 
 Questa integrazione ti consente di sfruttare le previsioni dei clienti. Vedi [Utilizzo di Customer AI](../ai-services/leveraging-customer-ai.md)
 

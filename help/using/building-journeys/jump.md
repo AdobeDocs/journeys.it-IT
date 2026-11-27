@@ -2,17 +2,16 @@
 product: adobe campaign
 title: Passaggio da un percorso a un altro
 description: Passaggio da un percorso a un altro
+badge: label="Legacy" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
 exl-id: 520376aa-2cb5-46d6-8f21-3e03544f5da1
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '832'
+source-wordcount: '833'
 ht-degree: 12%
-
 ---
-
 # Passaggio da un percorso a un altro {#jump}
 
 

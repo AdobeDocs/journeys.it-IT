@@ -2,6 +2,7 @@
 product: adobe campaign
 title: Sfruttare i punteggi di Customer AI
 description: Sfruttare i punteggi di Customer AI
+badge: label="Legacy" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '162'
+source-wordcount: '163'
 ht-degree: 34%
 ---
 # Sfruttare IA per l&#39;analisi dei clienti {#customer-ai}
@@ -34,7 +35,7 @@ ht-degree: 34%
 >_Questa documentazione fa riferimento ai precedenti materiali su Journey Orchestration, che è stato sostituito da Journey Optimizer. In caso di domande sull’accesso a Journey Orchestration o Journey Optimizer, contatta il team del tuo account._
 
 
-IA per l’analisi dei clienti fa parte di Intelligent Services. Consente di prevedere le probabili azioni di un cliente. Consulta la [documentazione](https://experienceleague.adobe.com/docs/experience-platform/intelligent-services/customer-ai/overview.html?lang=it).
+IA per l’analisi dei clienti fa parte di Intelligent Services. Consente di prevedere le probabili azioni di un cliente. Consulta la [documentazione](https://experienceleague.adobe.com/docs/experience-platform/intelligent-services/customer-ai/overview.html).
 
 IA per l’analisi dei clienti consente ai brand di creare punteggi basati sull’apprendimento automatico di abbandono o conversione che saranno disponibili come attributi di profilo nei profili Adobe Experience Platform (Real-time Customer Profile).
 

@@ -2,17 +2,16 @@
 product: adobe campaign
 title: Attività Attendi
 description: Scopri l’attività Attendi
+badge: label="Legacy" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
 exl-id: 819ff3c3-0e3e-4d86-b5d2-10c5b10d19e6
-source-git-commit: 58514d6757f9705f5baa71cfbbe0bdfe65c8e16c
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '421'
+source-wordcount: '422'
 ht-degree: 19%
-
 ---
-
 # Attività Attendi{#section_rlm_nft_dgb}
 
 

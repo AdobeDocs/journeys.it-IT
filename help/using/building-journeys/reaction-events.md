@@ -2,17 +2,16 @@
 product: adobe campaign
 title: Eventi di reazione
 description: Scopri gli eventi di reazione
+badge: label="Legacy" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
 exl-id: 2f2a2905-1521-48d9-b593-9b31238282a5
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '475'
+source-wordcount: '476'
 ht-degree: 13%
-
 ---
-
 # Eventi di reazione {#section_dhx_gss_dgb}
 
 
@@ -48,7 +47,7 @@ Di seguito sono riportati i diversi passaggi per configurare gli eventi di reazi
 >
 >Gli eventi di reazione non possono tenere traccia delle azioni e-mail, SMS o push che si verificano in un percorso diverso.
 >
->Gli eventi di reazione tengono traccia dei clic sui collegamenti di tipo &quot;tracciato&quot; (vedi questa [pagina](https://experienceleague.adobe.com/docs/campaign-standard/using/designing-content/links.html?lang=it#about-tracked-urls)). L’annullamento dell’abbonamento e i collegamenti alle pagine mirror non vengono presi in considerazione.
+>Gli eventi di reazione tengono traccia dei clic sui collegamenti di tipo &quot;tracciato&quot; (vedi questa [pagina](https://experienceleague.adobe.com/docs/campaign-standard/using/designing-content/links.html#about-tracked-urls)). L’annullamento dell’abbonamento e i collegamenti alle pagine mirror non vengono presi in considerazione.
 
 >[!IMPORTANT]
 >

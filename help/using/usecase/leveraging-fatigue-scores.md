@@ -5,9 +5,10 @@ description: Scopri come sfruttare i punteggi di fatica in percorsi
 product_v2:
   - id: cf67d108-ecf9-4fde-af49-3a3c39083bc8
     internal-label: Journey Orchestration
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+badge: label="Legacy" type="Informative"
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '262'
+source-wordcount: '263'
 ht-degree: 7%
 ---
 
@@ -17,7 +18,7 @@ Questo caso d’uso ti mostrerà come sfruttare i punteggi di fatica per evitare
 
 >[!NOTE]
 >
->La funzionalità Punteggio di fatica predittivo è disponibile solo per i clienti che utilizzano il [Connettore dati Adobe Experience Platform](https://experienceleague.adobe.com/docs/campaign-standard/using/integrating-with-adobe-cloud/adobe-experience-platform/data-connector/aep-about-data-connector.html?lang=it).
+>La funzionalità Punteggio di fatica predittivo è disponibile solo per i clienti che utilizzano il [Connettore dati Adobe Experience Platform](https://experienceleague.adobe.com/docs/campaign-standard/using/integrating-with-adobe-cloud/adobe-experience-platform/data-connector/aep-about-data-connector.html).
 
 ## Configurazione dell’evento {#section_ptb_ws1_ffb}
 
